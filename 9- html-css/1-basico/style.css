@@ -1,0 +1,19 @@
+/*ZERAR CONFIGURAÇÃO DO NAVEGADOR*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: rgb(65, 125, 137);
+}
+h1{
+    color: rgb(255, 0, 217);
+    font-size: 60px;
+    text-align: center;
+    margin: 20px;
+    margin-bottom: 60px;
+}
