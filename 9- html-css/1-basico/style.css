@@ -9,6 +9,21 @@ body {
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 15px;
     color: rgb(65, 125, 137);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+
+.body-página-1{
+    background-image: url(https://cdn.photoroom.com/v2/image-cache?path=gs://background-7ef44.appspot.com/backgrounds_v3/christmas/15_-_christmas.jpg);
+}
+
+
+.body-página-2{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEEVliPUE0B4DI8y1PSUVFS9LZruvzyCRYSO3bt0uuYg&s=10);
+
 }
 h1{
     color: rgb(255, 0, 217);
@@ -17,3 +32,28 @@ h1{
     margin: 20px;
     margin-bottom: 60px;
 }
+
+a {
+    display: block;
+    color: rgb(140, 24, 24);
+    text-decoration: none;
+    margin: 15px;
+    text-align: center;
+}
+
+p{
+    margin:20px ;
+    color: rgb(255, 0, 0);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+paragrafo-1{
+    color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+}
+
