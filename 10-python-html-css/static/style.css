@@ -3,7 +3,22 @@
     margin: 0;
     box-sizing: border-box;
 }
-
+body{
+    /* PARA ARRUMAR A IMAGEM NA PAGINA*/
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.body-index{
+    background-image: url(./img/bg-index.jpg);
+}
+.body-sobre{
+    background-image: url(./img/bg-sobre.jpg);
+}
+.body-servicos{
+    background-image: url(./img/bg-servico.jpg);
+}
 h1{
     font-size: 40px;
     font-family: Arial, Helvetica, sans-serif; 
@@ -12,5 +27,5 @@ h1{
 
 p{
     font-size: 14px;
-    color: rgba(0, 0, 0, 0.481);
+    color: rgb(255, 0, 0);
 }

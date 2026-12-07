@@ -10,10 +10,17 @@ app = Flask(__name__)
 @app.route('/')
 def home():
     return render_template('index.html')
-
-@app.route('/Sobre')
-def home():
+#SOBRE
+@app.route('/sobre')
+def sobre():
     return render_template('sobre.html')
+
+#SERVIÇOS
+@app.route('/servicos')
+def servicos():
+    return render_template('servicos.html')
+
+
 # FUNÇAO PARA EXECULTAR O ARQUIVO PYTHON(APP.PY)
 if __name__ == '__main__':
     app.run(debug=True)
