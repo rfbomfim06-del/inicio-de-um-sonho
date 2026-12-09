@@ -22,6 +22,9 @@ img{
     height: auto;
     margin: 5px auto;
 }
+.img-1{
+    max-width: 30px;
+}
 p{
     text-align: center;
     font-size: 15px;
@@ -32,4 +35,23 @@ footer{
     padding: 15px;
     width: 100%;
     bottom: 0;
+}
+body{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index{
+    background-image: url(../static/img/bg-sobre.jpg);
+}
+.body-produto{
+    background-image: url(../static/img/bg-sobre.jpg);
+}
+.body-servico{
+    background-image: url(../static/img/bg-sobre.jpg);
+}
+.body-sobre{
+    background-image: url(../static/img/bg-sobre.jpg);
 }

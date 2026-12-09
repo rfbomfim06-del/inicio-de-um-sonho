@@ -13,6 +13,18 @@ def atualizar_data():
 @app.route('/')
 def index():
     return render_template('index.html')
+# CARREGA A PÁGINA sobre.html
+@app.route('/sobre')
+def sobre():
+    return render_template('sobre.html')
+# CARREGA A PÁGINA servirços.html
+@app.route('/servicos')
+def servicos():
+    return render_template('servicos.html')
+# CARREGA A PÁGINA servirços.html
+@app.route('/produtos')
+def produtos():
+    return render_template('produtos.html')
 
 if __name__ =='__main__':
     app.run(debug=True)
